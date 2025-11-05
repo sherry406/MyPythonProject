@@ -1,0 +1,4 @@
+{
+    "python.defaultInterpreterPath": "./venv/Scripts/python.exe",
+    "terminal.integrated.shellArgs.windows": ["-ExecutionPolicy", "Bypass"]
+}
